@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment 
+metadata: 
+ name: pipeline
+spec:
+ replicas: 4
+ selector:
+  matchLabels:
+   type: app
+ template:
+  metadata:
+   name: conname
+   labels:
+    type: app
+  spec:
+   containers:
+    - name: nginx
+      image: yaswanth1494/gha-pyapp:${GITHUB_SHA::7}
+
+
+
+
+
+      

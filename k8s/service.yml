@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+ name: Service
+spec:
+ selector:
+  type: app
+ type: LoadBalancer
+ ports:
+  - port: 80
+    targetPort: 8000
+
